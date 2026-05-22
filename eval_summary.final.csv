@@ -1,0 +1,7 @@
+group,n,faithfulness,answer_relevance,context_precision,refusal_rate
+ALL,30,0.802,0.915,0.705,0.000
+EN,21,0.786,0.912,0.663,0.000
+DE,9,0.838,0.921,0.803,0.000
+easy,18,0.834,0.918,0.601,0.000
+multi_hop,8,0.729,0.907,0.802,0.000
+refusal,4,,,0.979,0.000

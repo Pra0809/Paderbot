@@ -1,0 +1,29 @@
+# Secrets — never commit these.
+.env
+.env.*
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# Python junk
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Eval intermediates (the .final.csv is kept; the plain one is regenerable)
+eval_predictions.json
+eval_scores.json
+eval_summary.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Note: chroma_db/ and data/pages.jsonl are committed on purpose — small,
+# and shipping the prebuilt index means the demo starts with no rebuild step.
