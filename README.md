@@ -20,7 +20,7 @@ source page**. When it doesn't have the information, it says so instead of
 guessing.
 
 **Live demo:** _(https://huggingface.co/spaces/Pra2002/Paderbot)_
-**Code:** _(https://github.com/Pra0809/paderbot)_
+**Code:** _(https://github.com/Pra0809/Paderbot)_
 
 ---
 
