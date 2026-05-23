@@ -19,8 +19,8 @@ Studierendenwerk, enrolment steps — and it answers with **citations back to th
 source page**. When it doesn't have the information, it says so instead of
 guessing.
 
-**Live demo:** _(Hugging Face Space link — added on deploy)_
-**Code:** _(GitHub link — added on deploy)_
+**Live demo:** _(https://huggingface.co/spaces/Pra2002/Paderbot)_
+**Code:** _(https://github.com/Pra0809/paderbot)_
 
 ---
 
@@ -149,7 +149,7 @@ scratch instead: `python scrape.py` → `python index.py`.
 
 ---
 
-## Engineering decisions worth noting
+## Decisions
 
 - **Curated-URL crawl, not recursive.** A broad crawl pulled in 1,200+ noisy
   URLs (news, research, PhD, equality-office pages). Scoping to ~14 English-taught
@@ -185,5 +185,3 @@ scratch instead: `python scrape.py` → `python index.py`.
 Python · sentence-transformers · ChromaDB · rank-bm25 · Groq (Llama 3.1 / 3.3) ·
 Streamlit
 
-Built as a self-directed learning project: one week learning RAG from first
-principles, one week building and evaluating PaderBot.
